@@ -21,6 +21,7 @@ It is plain HTML and JavaScript, with nothing to build. The game loads its own f
 | Look | Drag on the right side | Drag the mouse |
 | Talk, dig, get in, bail | The big burst button | E, Space or Enter |
 | Whack, or fire the cannons at sea | The pink burst button | F or J |
+| Fish | Stop the boat or stand by the water, then the blue burst button. Hold to reel | F, hold to reel |
 | Satchel | Top right | Escape |
 
 The game saves when you step on or off the boat, on that device only.
@@ -32,6 +33,8 @@ The game saves when you step on or off the boat, on that device only.
 | `story.js` | Everything people say, and what happens when |
 | `game.js` | Sailing, walking, fights, food, shops, menus |
 | `pirate.js` | Loot, ship building, rival captains, sea fights |
+| `fish.js` | Fishing, the 24 kinds of fish, the fish book |
+| `garb.js` | Belts, braid, jewellery and tattoos |
 | `places.js` | The islands and what is on them |
 | `world.js` | Land, sea, sky, weather, buildings |
 | `cast.js` | People, faces, clothes, weapons, Colin |
