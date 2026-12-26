@@ -75,4 +75,4 @@ canvas#c{position:absolute;inset:0;width:100%;height:100%;display:block}
 #bars .him{position:absolute;left:50%;top:calc(10px + var(--st));transform:translateX(-50%);width:min(360px,42vw);text-align:center}#bars b{font:400 1.25em/1 Reg;color:#fff;-webkit-text-stroke:7px var(--ink);paint-order:stroke fill;display:block}#bars b span{display:inline-block}#bars canvas{width:100%;display:block}#bars .us{position:absolute;left:50%;bottom:calc(14px + var(--sb));transform:translateX(-50%);width:min(240px,34vw);text-align:center}
 .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:56vw}@media(orientation:portrait){.tabs{max-width:96vw}#bars .us{bottom:calc(150px + var(--sb))}}
 
-#hud:has(#bars .him) #task{display:none}@media(orientation:portrait){#bars .him{top:calc(70px + var(--st))}}
+#hud:has(#bars .him) #task{display:none}@media(orientation:portrait){#bars .him{top:calc(104px + var(--st))}}
