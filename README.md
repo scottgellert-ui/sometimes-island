@@ -2,6 +2,8 @@
 
 A 3D anime sailing adventure for iPad and phone that runs in Safari. Gran left you a leaking rowboat, a rude pelican and forty years of notes about an island nobody can agree on. It's getting slower. Somebody has to go.
 
+Ten captains stand between you and best pirate in the land. Comb beaches and wrecks for ship parts, turn a rowboat into a galleon, and beat the names on the board. Once you have a title, people come to take it.
+
 This is the first sea. More are planned.
 
 ## Play it
@@ -18,7 +20,7 @@ It is plain HTML and JavaScript, with nothing to build. The game loads its own f
 | Walk or sail | Drag on the left side | WASD or arrows |
 | Look | Drag on the right side | Drag the mouse |
 | Talk, dig, get in, bail | The big burst button | E, Space or Enter |
-| Whack | The pink burst button | F or J |
+| Whack, or fire the cannons at sea | The pink burst button | F or J |
 | Satchel | Top right | Escape |
 
 The game saves when you step on or off the boat, on that device only.
@@ -29,14 +31,16 @@ The game saves when you step on or off the boat, on that device only.
 |---|---|
 | `story.js` | Everything people say, and what happens when |
 | `game.js` | Sailing, walking, fights, food, shops, menus |
+| `pirate.js` | Loot, ship building, rival captains, sea fights |
 | `places.js` | The islands and what is on them |
 | `world.js` | Land, sea, sky, weather, buildings |
 | `cast.js` | People, faces, clothes, weapons, Colin |
-| `toon.js` | The ink-and-paint look |
+| `toon.js` | The painted look, light and film colour |
+| `art.js` | Brush strokes, menus and item pictures |
 | `ui.js`, `ui.css` | Speech balloons, buttons, pages |
 | `sfx.js` | Sound effects and playing the songs |
 | `m_*.mp3` | The songs |
 
 ## Credits
 
-[three.js](https://threejs.org) (MIT). Fonts: Reggae One, Shantell Sans and Mansalva (SIL Open Font License). The songs are original, played on instruments from GeneralUser GS by S. Christian Collins.
+[three.js](https://threejs.org) (MIT). Fonts: redrawn from Kaisei Tokumin and Yuji Boku (SIL Open Font License). The songs are original, played on instruments from GeneralUser GS by S. Christian Collins.
