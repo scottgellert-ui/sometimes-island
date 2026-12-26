@@ -39,6 +39,7 @@ The game saves when you step on or off the boat, on that device only.
 | `story.js` | Everything people say, and what happens when |
 | `game.js` | Sailing, walking, fights, food, shops, menus |
 | `pirate.js` | Loot, ship building, rival captains, sea fights |
+| `saga.js` | What each captain knows, and the ending |
 | `fun.js` | Weather, waves, wreckage, leaps, the big punch, rings, smugglers |
 | `fish.js` | Fishing, the 24 kinds of fish, the fish book |
 | `garb.js` | Belts, braid, jewellery and tattoos |
