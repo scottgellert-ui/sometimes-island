@@ -95,3 +95,21 @@ body:has(#page.on) #hud,body:has(#page.on) #pads,body:has(#page.on) #tags{opacit
 .nah{animation:nah .32s}@keyframes nah{25%{translate:-6px 0}50%{translate:5px 0}75%{translate:-3px 0}}
 .k,.it,.tb,.pick button{touch-action:pan-y}
 .clue{font:400 1.3em/1.15 Man;margin:.25em 0 .35em;padding-left:.9em;text-indent:-.9em}.clue::before{content:'\2013\00a0'}
+/* ---- cutscenes ---- */
+#bars2{position:absolute;inset:0;pointer-events:none;z-index:2}#bars2 i{position:absolute;left:0;right:0;height:10.5vh;background:#07060c;transition:transform .45s cubic-bezier(.3,.7,.2,1)}#bars2 i:first-child{top:0;transform:translateY(-101%)}#bars2 i:last-child{bottom:0;transform:translateY(101%)}#bars2.on i{transform:none}
+@media(orientation:portrait){#bars2 i{height:9vh}}
+#talk{z-index:4}#veil{z-index:3}.film #hud,.film #pads,.film #tags{opacity:0!important}
+#sub{position:absolute;left:50%;bottom:calc(10.5vh + 16px);transform:translateX(-50%);width:min(30em,88vw);text-align:center;color:#fff}
+#sub b{display:block;font:400 1.02em/1 Reg;-webkit-text-stroke:6px #14101f;paint-order:stroke fill;margin-bottom:.18em;letter-spacing:.02em}
+#sub p{font:700 1.42em/1.22 Sha;-webkit-text-stroke:7px #14101f;paint-order:stroke fill;text-wrap:balance}#sub em{font:400 1.12em/1 Reg;color:#ffe08a}
+#sub s{text-decoration:none;opacity:0}#sub s.on{opacity:1}
+#sub.loud p{font:400 2.1em/1.05 Reg;color:#ffe9b0;-webkit-text-stroke:9px #14101f;transform:rotate(-1.5deg)}
+#sub.nar{width:min(40em,90vw)}#sub.nar p{font:400 1.6em/1.18 Man;color:#fff6e0;-webkit-text-stroke:6px #14101f}
+.nx2{display:block;width:0;height:0;margin:.35em auto -.7em;border:9px solid transparent;border-top:13px solid #ffd45a;border-bottom:0;filter:drop-shadow(0 0 0 #14101f) drop-shadow(0 2px 0 #14101f);animation:nx 1s infinite}
+@media(orientation:portrait){#sub{bottom:calc(9vh + 26px)}#sub p{font-size:1.3em}}
+@media(max-height:480px){#sub p{font-size:1.15em}#sub.nar p{font-size:1.4em}#sub.loud p{font-size:1.6em}}
+#skip{all:unset;position:absolute;z-index:6;right:calc(18px + var(--sr));top:calc(max(14px,2.2vh) + var(--st));font:400 1.15em Reg;color:#fff3dc;padding:.45em .9em;cursor:pointer;-webkit-text-stroke:5px #14101f;paint-order:stroke fill;min-width:64px;min-height:44px;text-align:center;box-sizing:border-box}
+.eyec{position:absolute;inset:0}.eyec canvas{position:absolute;left:0;width:100%;animation:ecl .22s cubic-bezier(.1,.8,.3,1) both}.eyec canvas.rt{animation-name:ecr}@keyframes ecl{from{transform:translateX(-102%)}}@keyframes ecr{from{transform:translateX(102%)}}.eyec.out canvas{transition:opacity .16s,scale .16s;opacity:0;scale:1 .1}
+#c.imp{filter:grayscale(1) contrast(9) invert(1)}#c.imp2{filter:grayscale(1) contrast(9)}
+.plc{position:absolute;left:6vw;bottom:calc(10.5vh + 5vh);color:#fff;animation:plc .5s cubic-bezier(.2,.9,.3,1)}.plc b{display:block;font:400 min(15vw,19vh)/.95 Reg;color:#fff3dc;-webkit-text-stroke:.13em #14101f;paint-order:stroke fill}.plc i{font:400 1.9em Man;-webkit-text-stroke:6px #14101f;paint-order:stroke fill;margin-left:.3em}.plc span{display:inline-block}@keyframes plc{from{opacity:0;translate:-6vw 0}}.plc.out{transition:opacity .45s;opacity:0}
+.film .pick{bottom:calc(10.5vh + 24px)}
